@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">Rickshaw Guardian</string>
+    <string name="header_subtitle">बैटरी सुरक्षा</string>
+
+    <string name="status_off_title">सुरक्षा बंद</string>
+    <string name="status_off_sub">शुरू करने के लिए नीचे हरा बटन दबाएँ</string>
+    <string name="status_powercut_title">पावर बंद!</string>
+    <string name="status_locked_sub">बैटरी रिमोट से लॉक कर दी गई</string>
+    <string name="status_cut_sub">बैटरी की पावर काट दी गई</string>
+    <string name="status_connecting_title">जुड़ रहा है…</string>
+    <string name="status_connecting_sub">बैटरी से कनेक्ट हो रहा है, कृपया रुकें</string>
+    <string name="status_reconnecting_title">फिर से जुड़ रहा है…</string>
+    <string name="status_reconnecting_sub">कनेक्शन वापस ले रहे हैं</string>
+    <string name="status_connected_title">जुड़ गया</string>
+    <string name="status_connected_sub">डेटा आ रहा है…</string>
+    <string name="status_protected_title">सुरक्षित</string>
+    <string name="status_protected_sub_defense">कोई और आपकी बैटरी से कनेक्ट नहीं कर सकता</string>
+    <string name="status_protected_sub_watch">आपकी बैटरी पर नज़र रखी जा रही है</string>
+    <string name="live_info">बैटरी %1$d%%   •   पावर: चालू</string>
+    <string name="live_info_defense">बैटरी %1$d%%   •   पावर: चालू   •   🛡</string>
+    <string name="live_battery_only">बैटरी %1$d%%</string>
+
+    <string name="btn_start">▶  सुरक्षा चालू करें</string>
+    <string name="btn_stop">⏸  सुरक्षा बंद करें</string>
+    <string name="step1_title">चरण 1 — अपनी बैटरी चुनें</string>
+    <string name="device_label">बैटरी: %1$s</string>
+    <string name="device_none">चुनी नहीं गई</string>
+    <string name="btn_find_battery">बैटरी खोजें और चुनें</string>
+    <string name="btn_keep_alive">हमेशा चालू रखें (ज़रूरी)</string>
+    <string name="more_options">और विकल्प</string>
+    <string name="records_count">रिकॉर्ड: %1$d घटनाएँ</string>
+    <string name="btn_view_records">रिकॉर्ड देखें</string>
+    <string name="btn_sms">SMS अलर्ट नंबर</string>
+    <string name="btn_lock_test">बैटरी लॉक टेस्ट</string>
+    <string name="btn_share">रिकॉर्ड भेजें</string>
+    <string name="btn_settings">सेटिंग्स</string>
+    <string name="defense_on">डिफेंस मोड: चालू</string>
+    <string name="defense_off">डिफेंस मोड: बंद</string>
+    <string name="footer_note">यह ऐप आपकी बैटरी को कंट्रोल नहीं करती — सिर्फ सुरक्षा करती है।</string>
+
+    <string name="ok">ठीक है</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="close">बंद करें</string>
+    <string name="allow_permissions">Guardian को काम करने के लिए कृपया अनुमति दें</string>
+    <string name="protection_started">सुरक्षा चालू हो गई</string>
+    <string name="protection_stopped">सुरक्षा बंद हो गई</string>
+    <string name="choose_battery_first">पहले अपनी बैटरी चुनें</string>
+    <string name="turn_on_bluetooth">कृपया ब्लूटूथ चालू करें</string>
+    <string name="scanning_hint">6 सेकंड स्कैन… फ़ोन को बैटरी के पास रखें</string>
+    <string name="no_devices">कोई डिवाइस नहीं मिला — फिर कोशिश करें</string>
+    <string name="select_battery_title">अपनी बैटरी चुनें</string>
+    <string name="scan_searching">आस-पास के डिवाइस खोज रहे हैं…</string>
+    <string name="scan_hint">इसे खुला रखें — स्कैन चलता रहेगा। अपनी बैटरी पर टैप करके चुनें।</string>
+    <string name="saved_press_start">सेव हो गया। अब “सुरक्षा चालू करें” दबाएँ।</string>
+
+    <string name="sms_title">SMS अलर्ट नंबर (वैकल्पिक)</string>
+    <string name="sms_msg">चलती गाड़ी में शटडाउन होने पर Guardian इस नंबर पर SMS भेजेगा।</string>
+    <string name="sms_hint">जैसे +91XXXXXXXXXX</string>
+    <string name="sms_save_enable">सेव करें और चालू करें</string>
+    <string name="sms_turn_off">SMS बंद करें</string>
+    <string name="sms_enabled">SMS अलर्ट चालू</string>
+    <string name="sms_off">SMS अलर्ट बंद</string>
+
+    <string name="records_title">रिकॉर्ड</string>
+    <string name="clear_all">सब हटाएँ</string>
+    <string name="clear_confirm">सारे रिकॉर्ड हटा दें? यह वापस नहीं आएगा।</string>
+    <string name="delete">हटाएँ</string>
+    <string name="keep">रखें</string>
+    <string name="cleared">हटा दिया</string>
+    <string name="share_report">रिकॉर्ड शेयर करें</string>
+
+    <string name="batt_already_allowed">पहले से अनुमति है ✓</string>
+    <string name="keepalive_title">Guardian को हमेशा चालू रखें (%1$s)</string>
+    <string name="keepalive_msg">24/7 सुरक्षा के लिए, अपने %1$s फ़ोन में यह भी करें:\n\n• Guardian के लिए Autostart / Auto-launch चालू करें\n• बैटरी उपयोग को \"No restrictions\" पर रखें\n• ऐप को Recents में लॉक करें ताकि वह हटे नहीं\n\nहर ब्रांड के लिए तरीका अलग है — अपने फ़ोन के लिए गाइड खोलें।</string>
+    <string name="open_guide">गाइड खोलें</string>
+
+    <string name="defense_on_toast">डिफेंस चालू — लागू करने के लिए Start दबाएँ</string>
+    <string name="defense_off_toast">डिफेंस बंद</string>
+
+    <string name="lock_test_hint">6 सेकंड टेस्ट… Guardian को जुड़ा रहने दें</string>
+    <string name="lock_test_need_start">पहले सुरक्षा चालू करें और जुड़ने तक रुकें, फिर टेस्ट करें</string>
+    <string name="lock_test_title">बैटरी लॉक टेस्ट</string>
+    <string name="lock_test_single">✅ अच्छी खबर — सिंगल कनेक्शन।\n\nGuardian के जुड़े रहने पर आपकी बैटरी दिखना बंद हो जाती है, इसलिए हमलावर का फ़ोन कनेक्ट नहीं हो सकता। सुरक्षा अच्छे से काम करेगी।</string>
+    <string name="lock_test_multi">⚠ Guardian के जुड़े रहने पर भी आपकी बैटरी दिखती है।\n\nयह कई कनेक्शन की अनुमति दे सकती है, इसलिए अकेले यह बचाव कमज़ोर हो सकता है। ESP32 डिवाइस / हार्डवेयर विकल्प भी सोचें।</string>
+
+    <string name="choose_language_title">भाषा चुनें</string>
+    <string name="choose_language_msg">आपको कौन सी भाषा चाहिए?</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिंदी (Hindi)</string>
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_language_current">भाषा: %1$s</string>
+
+    <string name="notif_watching">Rickshaw Guardian — नज़र रखी जा रही है</string>
+    <string name="svc_starting">शुरू हो रहा है…</string>
+    <string name="svc_no_battery">कोई बैटरी नहीं चुनी — ऐप खोलकर बैटरी चुनें</string>
+    <string name="svc_defense_on">डिफेंस चालू — कनेक्शन पकड़ रखा है</string>
+    <string name="svc_monitoring">आपकी बैटरी की सुरक्षा हो रही है</string>
+    <string name="svc_bt_off">⚠ ब्लूटूथ बंद — सुरक्षा रुकी। ब्लूटूथ वापस चालू करें।</string>
+    <string name="svc_bt_on">ब्लूटूथ चालू — कनेक्शन फिर सुरक्षित कर रहे हैं…</string>
+    <string name="alarm_cut_title">⚠ चलती गाड़ी में बैटरी बंद!</string>
+    <string name="alarm_intrusion_title">⚠ कोई आपकी बैटरी एक्सेस कर रहा है!</string>
+</resources>

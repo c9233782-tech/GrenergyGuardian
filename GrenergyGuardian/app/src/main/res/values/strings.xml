@@ -1,0 +1,108 @@
+<resources>
+    <string name="app_name">Rickshaw Guardian</string>
+    <string name="header_subtitle">Battery protection</string>
+
+    <!-- Status hero -->
+    <string name="status_off_title">PROTECTION OFF</string>
+    <string name="status_off_sub">Tap the green button below to start</string>
+    <string name="status_powercut_title">POWER CUT!</string>
+    <string name="status_locked_sub">Battery was locked remotely</string>
+    <string name="status_cut_sub">Battery power was cut</string>
+    <string name="status_connecting_title">CONNECTING…</string>
+    <string name="status_connecting_sub">Connecting to your battery, please wait</string>
+    <string name="status_reconnecting_title">RECONNECTING…</string>
+    <string name="status_reconnecting_sub">Taking the connection back</string>
+    <string name="status_connected_title">CONNECTED</string>
+    <string name="status_connected_sub">Getting data…</string>
+    <string name="status_protected_title">PROTECTED</string>
+    <string name="status_protected_sub_defense">No one else can connect to your battery</string>
+    <string name="status_protected_sub_watch">Watching your battery</string>
+    <string name="live_info">Battery %1$d%%   •   Power: ON</string>
+    <string name="live_info_defense">Battery %1$d%%   •   Power: ON   •   🛡</string>
+    <string name="live_battery_only">Battery %1$d%%</string>
+
+    <!-- Buttons -->
+    <string name="btn_start">▶  Start Protection</string>
+    <string name="btn_stop">⏸  Stop Protection</string>
+    <string name="step1_title">Step 1 — Choose your battery</string>
+    <string name="device_label">Battery: %1$s</string>
+    <string name="device_none">not selected</string>
+    <string name="btn_find_battery">Find &amp; select battery</string>
+    <string name="btn_keep_alive">Keep always-on (important)</string>
+    <string name="more_options">More options</string>
+    <string name="records_count">Records: %1$d events</string>
+    <string name="btn_view_records">View records</string>
+    <string name="btn_sms">SMS alert number</string>
+    <string name="btn_lock_test">Battery lock test</string>
+    <string name="btn_share">Share records</string>
+    <string name="btn_settings">Settings</string>
+    <string name="defense_on">Defense mode: ON</string>
+    <string name="defense_off">Defense mode: OFF</string>
+    <string name="footer_note">This app never controls your battery — it only protects it.</string>
+
+    <!-- Dialogs / toasts -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="allow_permissions">Please allow the permissions for Guardian to work</string>
+    <string name="protection_started">Protection started</string>
+    <string name="protection_stopped">Protection stopped</string>
+    <string name="choose_battery_first">Choose your battery first</string>
+    <string name="turn_on_bluetooth">Please turn on Bluetooth</string>
+    <string name="scanning_hint">Scanning 6s… hold the phone near the battery</string>
+    <string name="no_devices">No devices found — try again</string>
+    <string name="select_battery_title">Select your battery</string>
+    <string name="scan_searching">Searching nearby devices…</string>
+    <string name="scan_hint">Keep this open — scanning continues. Tap your battery to select.</string>
+    <string name="saved_press_start">Saved. Now press Start Protection.</string>
+
+    <string name="sms_title">SMS alert number (optional)</string>
+    <string name="sms_msg">Guardian will text this number if a shutdown-while-moving is detected.</string>
+    <string name="sms_hint">e.g. +91XXXXXXXXXX</string>
+    <string name="sms_save_enable">Save &amp; enable</string>
+    <string name="sms_turn_off">Turn off SMS</string>
+    <string name="sms_enabled">SMS alerts enabled</string>
+    <string name="sms_off">SMS alerts off</string>
+
+    <string name="records_title">Records</string>
+    <string name="clear_all">Clear all</string>
+    <string name="clear_confirm">Delete all recorded evidence? This cannot be undone.</string>
+    <string name="delete">Delete</string>
+    <string name="keep">Keep</string>
+    <string name="cleared">Cleared</string>
+    <string name="share_report">Share evidence report</string>
+
+    <string name="batt_already_allowed">Already allowed ✓</string>
+    <string name="keepalive_title">Keep Guardian always-on (%1$s)</string>
+    <string name="keepalive_msg">For 24/7 protection, also do this on your %1$s phone:\n\n• Allow Autostart / Auto-launch for Guardian\n• Set battery usage to \"No restrictions\"\n• Lock the app in Recents so it isn\'t swiped away\n\nExact steps vary by brand — open the guide for yours.</string>
+    <string name="open_guide">Open guide</string>
+
+    <string name="defense_on_toast">Defense ON — press Start to apply</string>
+    <string name="defense_off_toast">Defense OFF</string>
+
+    <string name="lock_test_hint">Testing 6s… keep Guardian connected</string>
+    <string name="lock_test_need_start">Start protection first &amp; wait until connected, then test</string>
+    <string name="lock_test_title">Battery lock test</string>
+    <string name="lock_test_single">✅ Good news — SINGLE CONNECTION.\n\nWhile Guardian is connected your battery stops advertising, so an attacker\'s phone cannot connect. Protection will work well.</string>
+    <string name="lock_test_multi">⚠ Your battery still shows up while Guardian is connected.\n\nIt may allow multiple connections, so this defense alone may be weaker. Consider the ESP32 device / hardware option too.</string>
+
+    <!-- Language / settings -->
+    <string name="choose_language_title">Choose language</string>
+    <string name="choose_language_msg">Which language do you want?</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिंदी (Hindi)</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_current">Language: %1$s</string>
+
+    <!-- Service / notifications -->
+    <string name="notif_watching">Rickshaw Guardian — watching</string>
+    <string name="svc_starting">Starting…</string>
+    <string name="svc_no_battery">No battery selected — open the app and choose your battery</string>
+    <string name="svc_defense_on">Defense ON — holding the connection</string>
+    <string name="svc_monitoring">Protecting your battery</string>
+    <string name="svc_bt_off">⚠ Bluetooth OFF — protection paused. Turn Bluetooth back on.</string>
+    <string name="svc_bt_on">Bluetooth on — re-securing the connection…</string>
+    <string name="alarm_cut_title">⚠ Battery cut while moving!</string>
+    <string name="alarm_intrusion_title">⚠ Someone is accessing your battery!</string>
+</resources>
